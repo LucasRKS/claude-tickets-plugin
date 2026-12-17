@@ -1,0 +1,88 @@
+{
+  "handoffDir": "",
+  "language": "",
+  "artifactLanguage": "English",
+  "keepSourceTermsVerbatim": true,
+  "ticketSource": {
+    "type": "text",
+    "keyPattern": "[A-Z][A-Z0-9]+-\\d+",
+    "urlTemplate": "",
+    "jira": {
+      "site": "",
+      "mcpServer": ""
+    },
+    "github": {
+      "repo": "",
+      "keyPrefix": "GH"
+    },
+    "linear": {
+      "mcpServer": "linear"
+    }
+  },
+  "tracker": {
+    "writes": "off",
+    "mcpServerPattern": "atlassian|jira|linear|github",
+    "transitions": {
+      "planApproved": "",
+      "prOpened": ""
+    }
+  },
+  "git": {
+    "remote": "origin",
+    "baseBranch": "main",
+    "protectedBranches": [
+      "main",
+      "master",
+      "dev",
+      "develop"
+    ],
+    "branchPrefix": {
+      "feature": "feat/",
+      "bug": "fix/"
+    },
+    "shipApprovalHours": 2,
+    "github": {
+      "repo": "",
+      "account": ""
+    },
+    "prTitleFormat": "Conventional Commits, ticket key in parentheses: feat(scope): summary (KEY-123)"
+  },
+  "verify": {
+    "command": ""
+  },
+  "secretScan": {
+    "command": ""
+  },
+  "skills": {
+    "always": [],
+    "byArea": []
+  },
+  "knowledgeMcp": {
+    "enabled": false,
+    "name": "",
+    "toolSearch": "",
+    "probeTool": "",
+    "required": false,
+    "unreachableHint": ""
+  },
+  "apiCollection": {
+    "enabled": true,
+    "format": "postman",
+    "auth": ""
+  },
+  "worktree": {
+    "pathTemplate": "../{repo}-{key}",
+    "copyIgnored": [
+      ".env",
+      ".env.*",
+      ".claude/settings.local.json"
+    ],
+    "setupCommands": []
+  },
+  "notifications": true,
+  "files": {
+    "questionTriage": "",
+    "exclusions": "",
+    "learnings": ""
+  }
+}

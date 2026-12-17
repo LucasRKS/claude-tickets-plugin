@@ -1,0 +1,6 @@
+{
+  "_comment": "Optional per-repository overrides: save as <repo>/.claude/tickets.json. Same keys as config.json except handoffDir.",
+  "git": { "baseBranch": "develop" },
+  "verify": { "command": "./gradlew check" },
+  "skills": { "always": ["my-repo-conventions"] }
+}

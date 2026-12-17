@@ -1,0 +1,7 @@
+{
+  "name": "tickets",
+  "version": "1.0.0",
+  "description": "Ticket-to-PR loop with subagents, independent plan validation and code review, scripted fix-loop guardrails, resumable run state and a live dashboard. Git writes only on your explicit yes.",
+  "license": "MIT",
+  "keywords": ["tickets", "workflow", "code-review", "orchestration", "pull-request"]
+}

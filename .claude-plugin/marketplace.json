@@ -1,0 +1,14 @@
+{
+  "name": "claude-tickets",
+  "owner": { "name": "claude-tickets-plugin" },
+  "metadata": {
+    "description": "A ticket-to-PR loop for Claude Code with independent review and scripted guardrails."
+  },
+  "plugins": [
+    {
+      "name": "tickets",
+      "source": "./plugins/tickets",
+      "description": "Take one ticket (Jira, GitHub Issues, Linear or pasted text) to a reviewed pull request: explain, triage questions, grill, plan, validate, implement, review with fix-loop guardrails, write the PR. Git writes only on your explicit yes."
+    }
+  ]
+}

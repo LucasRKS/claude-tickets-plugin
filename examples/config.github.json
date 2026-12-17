@@ -1,0 +1,7 @@
+{
+  "ticketSource": { "type": "github", "github": { "repo": "", "keyPrefix": "GH" } },
+  "git": { "baseBranch": "main", "protectedBranches": ["main"] },
+  "verify": { "command": "make check" },
+  "apiCollection": { "enabled": false },
+  "worktree": { "setupCommands": [] }
+}

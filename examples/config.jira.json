@@ -1,0 +1,38 @@
+{
+  "language": "",
+  "artifactLanguage": "English",
+  "ticketSource": {
+    "type": "jira",
+    "keyPattern": "PROJ-\\d+",
+    "jira": { "site": "your-company.atlassian.net", "mcpServer": "atlassian" }
+  },
+  "tracker": {
+    "writes": "ask",
+    "transitions": { "planApproved": "In Progress", "prOpened": "In Review" }
+  },
+  "git": {
+    "baseBranch": "develop",
+    "protectedBranches": ["main", "develop"],
+    "github": { "repo": "your-org/your-repo", "account": "" }
+  },
+  "verify": { "command": "npm run lint && npm test && npm run build" },
+  "secretScan": { "command": "gitleaks detect --no-git --source" },
+  "skills": {
+    "always": [],
+    "byArea": [
+      { "when": "React components or hooks (src/ui/**)", "skills": ["react-testing"] },
+      { "when": "database schema or models", "skills": ["db-migrations"] }
+    ]
+  },
+  "knowledgeMcp": {
+    "enabled": true,
+    "name": "internal-docs",
+    "toolSearch": "internal-docs",
+    "probeTool": "search",
+    "required": false,
+    "unreachableHint": "connect the VPN, then reconnect the server in /mcp"
+  },
+  "worktree": {
+    "setupCommands": ["npm ci"]
+  }
+}
