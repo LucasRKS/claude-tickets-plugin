@@ -29,14 +29,14 @@ opening the PR, GitHub Issues as a source) the `gh` CLI signed in. For Jira or L
 matching MCP server connected in Claude Code (otherwise paste the ticket).
 
 ```bash
-claude plugin marketplace add <owner>/claude-tickets-plugin
+claude plugin marketplace add LucasRKS/claude-tickets-plugin
 ```
 
 ```bash
 claude plugin install tickets@claude-tickets
 ```
 
-Replace `<owner>` with the GitHub account that hosts this repository, or add a local clone instead:
+To work from a local clone instead, add it by path:
 `claude plugin marketplace add /path/to/claude-tickets-plugin`. Plugins load at session start, so
 open a new Claude Code session afterwards.
 
